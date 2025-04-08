@@ -5,7 +5,7 @@ This document provides a list of all data sets used and created by the CNS NRT e
 ### 1. /data/
 
 This directory contains three groups of data that are processed by R scripts to generate assessment results and figures: 
-* **../membership/ **includes the following files:
+* **../membership/** includes the following files:
   * _CNS_NRT-Faculty-Affiliations.csv_ provides faculty member names and their department affiliations.
   * _CNS_NRT-Membership-2024.csv_ is a proxy data for CNS NRT membership data, includes a member ID, member group, cohort group for doctoral fellows and affiliate students, and CNS NRT role for faculty members. 
     * Note the original student demographics data is not provided, to preserve students' right to privacy under FERPA.
@@ -36,35 +36,35 @@ This directory contains three groups of data that are processed by R scripts to 
 
 This directory mirrors the /data/ directory organizational structure of .../membership/, .../surveys/, & .../publications/. The directory is where analysis results (by R scripts) that used in the publication text. 
 * **../membership/** includes:
-  * CNS_NRT-DoctoralFellow-EthnicityCounts.csv provides of doctoral fellow self-reported ethnicity, broken out by cohorts.
-  * CNS_NRT-DoctoralFellow-GenderCounts.csv provides of doctoral fellow self-reported gender, broken out by cohorts.
-  * CNS_NRT-DoctoralFellow-PriorEducation.csv provides of doctoral fellow self-reported education, broken out by cohorts.
-  * CNS_NRT-DoctoralFellow-SecondProgram.csv provides the secondary doctoral program selected by the fellows in the program.
+  * _CNS_NRT-DoctoralFellow-EthnicityCounts.csv_ provides of doctoral fellow self-reported ethnicity, broken out by cohorts.
+  * _CNS_NRT-DoctoralFellow-GenderCounts.csv_ provides of doctoral fellow self-reported gender, broken out by cohorts.
+  * _CNS_NRT-DoctoralFellow-PriorEducation.csv_ provides of doctoral fellow self-reported education, broken out by cohorts.
+  * _CNS_NRT-DoctoralFellow-SecondProgram.csv_ provides the secondary doctoral program selected by the fellows in the program.
 * **../surveys/** includes:
-  * CNS_NRT-Survey_2019-2023-ResponseRates-overall.csv & CNS_NRT-Survey_2019-2023-ResponseRates-role.csv provide survey response rate calculations for each year & by CNS NRT group.
-  * CNS_NRT-Survey_2019-2023-Faculty_MentorshipImpact.csv provides descriptive analysis faculty members’ assessment of mentorships impact on doctoral fellow research skill development (i.e., grants writing, research, publication writing, presentation); calculated mean Likert scores, standard deviation.
-  * CNS_NRT-Survey_2019-2023-DoctoralFellow_MentorshipImpact.csv provides descriptive analysis doctoral fellows’ assessment of mentorships impact on their research skill development (i.e., research skills, publication writing, grants writing, presentation, collaboration, and interdisciplinary orientation) ; calculated mean Likert scores, standard deviation.
-  * CNS_NRT-Survey_2019-2023-DoctoralFellow_MentorshipQuality.csv provides descriptive analysis doctoral fellows’ assessment of mentorships quality; calculated mean Likert scores, standard deviation.
-  * CNS_NRT-Survey_2019-2023-DoctoralFellow_ProgramImpact.csv provides descriptive analysis doctoral fellows’ assessment of CNS NRT programs impact on their research skills (i.e., Publication Writing, Grant Writing, Presentation, Networking, Technical Skills); calculated mean Likert scores, standard deviation.
-  * CNS_NRT-Survey_2019-2023-DoctoralFellow_Satisfaction provides descriptive analysis doctoral fellows’ satisfaction with the CNS NRT programs; calculated mean Likert scores, standard deviation.
-* ../publications/ includes: the results of the scientometric analysis of CNS NRT publications that are organized into the following folders:
-  * ../network_analysis/ includes data co-authorship network data analysis results produced R, tidyverse packages & igraph network analysis packages in R; the network layout was generated using Gephi; networks were visualized using ggplot2 and ggnetwork packages in R. Networks were created for two time periods (2019-2021; 2019-2024), include two node (authors) and edge (relationships) datasets and set of coordinates.
-    * CNS_NRT-publications-coauthor_network_2018-2021.gefx & CNS_NRT-publications-coauthor_network_2018-2024.gefx are Gephi formatted networks that capture the coordinates for node and edges in the Figures 16 and 17; X & Y coordinates are extracted to two CSV formatted files:
-    * CNS_NRT-publications-coauthorship_coordinates.csv & CNS_NRT-publications-coauthorship_coordinates_2018-2021.csv provide coordinate data joined to author node lists.
-    * CNS_NRT-publications-coauthorship_nodes.csv & CNS_NRT-publications-coauthorship_nodes_2018-2021.csv provide author node lists and related data for co-authorship networks.
-    * CNS_NRT-publications-coauthorship_edges.csv & CNS_NRT-publications-coauthorship_edges_2018-2021.csv provide author node lists and related data for co-authorship networks.
-  * ../author_analysis/ includes further analysis of author publication counts and the relationships identified in the network. 
-    * CNS_NRT-publications-author_stats.csv provides author publication statistics used in the networks; variables include: author group, publication count (with annual cumulative counts). 
-    * CNS_NRT-publications-author_relationships_stats.csv provides analysis of the co-authorship network relationship pairs (dyads) identified in the co-authorship network analysis (e.g., doctoral fellow::collaborators, or faculty::doctoral fellows).
-  * ../group_analysis/ includes annualized publication count statistics for author and publications author by different NRT author groups (e.g., doctoral fellows, faculty, & collaborators).
-      * CNS_NRT-publications-group_author_count.csv
-      * CNS_NRT-publications-group+year_author_count-long.csv & CNS_NRT-publications-group+year_author_count-wide.csv
-      * CNS_NRT-publications-group+year_pub_count-long.csv & CNS_NRT-publications-group+year_pub_count-wide.csv
-  * ../wos_analysis/ includes publication and citation analysis results, collected on October 23, 2024.
-      * CNS_NRT-publications-wos_2018-2024.csv provides Web of Science records for 64 publications located on WoS databases, identified using the NSF Award ID and title searches.
-      * CNS_NRT-publications-wos_author_affiliations.csv provides data on author affiliations identified by Web of Science
-      * CNS_NRT-publications-wos_categories_journal.csv provides journal Web of Science subject categorization to describe disciplinary scope of CNS NRT research.
-      * CNS_NRT-publications-wos_citation_report_2018-2024.csv provides citation analysis from Web of Science for publications, includes the Sum of the Times Cited, Average Citations per Item, and h-index for 64 publications.
+  * _CNS_NRT-Survey_2019-2023-ResponseRates-overall.csv_ & _CNS_NRT-Survey_2019-2023-ResponseRates-role.csv_ provide survey response rate calculations for each year & by CNS NRT group.
+  * _CNS_NRT-Survey_2019-2023-Faculty_MentorshipImpact.csv_ provides descriptive analysis faculty members’ assessment of mentorships impact on doctoral fellow research skill development (i.e., grants writing, research, publication writing, presentation); calculated mean Likert scores, standard deviation.
+  * _CNS_NRT-Survey_2019-2023-DoctoralFellow_MentorshipImpact.csv_ provides descriptive analysis doctoral fellows’ assessment of mentorships impact on their research skill development (i.e., research skills, publication writing, grants writing, presentation, collaboration, and interdisciplinary orientation) ; calculated mean Likert scores, standard deviation.
+  * _CNS_NRT-Survey_2019-2023-DoctoralFellow_MentorshipQuality.csv_ provides descriptive analysis doctoral fellows’ assessment of mentorships quality; calculated mean Likert scores, standard deviation.
+  * _CNS_NRT-Survey_2019-2023-DoctoralFellow_ProgramImpact.csv_ provides descriptive analysis doctoral fellows’ assessment of CNS NRT programs impact on their research skills (i.e., Publication Writing, Grant Writing, Presentation, Networking, Technical Skills); calculated mean Likert scores, standard deviation.
+  * _CNS_NRT-Survey_2019-2023-DoctoralFellow_Satisfaction.csv_ provides descriptive analysis doctoral fellows’ satisfaction with the CNS NRT programs; calculated mean Likert scores, standard deviation.
+* **../publications/** includes the results of the scientometric analysis of CNS NRT publications that are organized into the following folders:
+  * **../network_analysis/** includes data co-authorship network data analysis results produced R, tidyverse packages & igraph network analysis packages in R; the network layout was generated using Gephi; networks were visualized using ggplot2 and ggnetwork packages in R. Networks were created for two time periods (2019-2021; 2019-2024), include two node (authors) and edge (relationships) datasets and set of coordinates.
+    * _CNS_NRT-publications-coauthor_network_2018-2021.gefx_ & _CNS_NRT-publications-coauthor_network_2018-2024.gefx_ are Gephi formatted networks that capture the coordinates for node and edges in the Figures 16 and 17; X & Y coordinates are extracted to two CSV formatted files:
+    * _CNS_NRT-publications-coauthorship_coordinates.csv_ & _CNS_NRT-publications-coauthorship_coordinates_2018-2021.csv_ provide coordinate data joined to author node lists.
+    * _CNS_NRT-publications-coauthorship_nodes.csv_ & _CNS_NRT-publications-coauthorship_nodes_2018-2021.csv_ provide author node lists and related data for co-authorship networks.
+    * _CNS_NRT-publications-coauthorship_edges.csv_ & _CNS_NRT-publications-coauthorship_edges_2018-2021.csv_ provide author node lists and related data for co-authorship networks.
+  * **../author_analysis/** includes further analysis of author publication counts and the relationships identified in the network. 
+    * _CNS_NRT-publications-author_stats.csv_ provides author publication statistics used in the networks; variables include: author group, publication count (with annual cumulative counts). 
+    * _CNS_NRT-publications-author_relationships_stats.csv_ provides analysis of the co-authorship network relationship pairs (dyads) identified in the co-authorship network analysis (e.g., doctoral fellow::collaborators, or faculty::doctoral fellows).
+  * **../group_analysis/** includes annualized publication count statistics for author and publications author by different NRT author groups (e.g., doctoral fellows, faculty, & collaborators).
+      * _CNS_NRT-publications-group_author_count.csv_
+      * _CNS_NRT-publications-group+year_author_count-long.csv_ & _CNS_NRT-publications-group+year_author_count-wide.csv_
+      * _CNS_NRT-publications-group+year_pub_count-long.csv_ & _CNS_NRT-publications-group+year_pub_count-wide.csv_
+  * **../wos_analysis/** includes publication and citation analysis results, collected on October 23, 2024.
+      * _CNS_NRT-publications-wos_2018-2024.csv_ provides Web of Science records for 64 publications located on WoS databases, identified using the NSF Award ID and title searches.
+      * _CNS_NRT-publications-wos_author_affiliations.csv_ provides data on author affiliations identified by Web of Science
+      * _CNS_NRT-publications-wos_categories_journal.csv_ provides journal Web of Science subject categorization to describe disciplinary scope of CNS NRT research.
+      * _CNS_NRT-publications-wos_citation_report_2018-2024.csv_ provides citation analysis from Web of Science for publications, includes the Sum of the Times Cited, Average Citations per Item, and h-index for 64 publications.
 
 ### **3. /supporting_information/**
 
