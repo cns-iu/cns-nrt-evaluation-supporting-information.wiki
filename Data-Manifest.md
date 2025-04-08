@@ -2,24 +2,24 @@
 
 This document provides a list of all data sets used and created by the CNS NRT evaluation team for this publication. Data are divided into three folders, “data” captures the original data sets collected by the evaluation team; “analysis” captures the analysis results data produced by R scripts for annual reports and this publication; “supporting information” includes all supporting data that is not presented in the publication.
 
-1) /data/
+### 1. /data/
 
 This directory contains three groups of data that are processed by R scripts to generate assessment results and figures: 
 * ../membership/ includes the following files:
   * CNS_NRT-Faculty-Affiliations.csv provides faculty member names and their department affiliations.
   * CNS_NRT-Membership-2024.csv is a proxy data for CNS NRT membership data, includes a member ID, member group, cohort group for doctoral fellows and affiliate students, and CNS NRT role for faculty members. 
     * Note the original student demographics data is not provided, to preserve students' right to privacy under FERPA.
-*	../surveys/ includes data related to the CNS NRT annual survey.
-  *	CNS_NRT-SurveyResponses_2019-2023-prepared.csv provides the annual survey responses from 2019-2023 from Qualtrics. Responses have been prepared to: 
-    *	Remove identifying information for respondent, including names, email addresses, geolocation data, and IP addresses. 
-    *	Names provided in qualitative responses have been de-identified.
-  *	CNS_NRT-SurveyResponseRates_2019-2023.csv provide survey response rates for each annual survey response rates for each CNS NRT member group.
-  *	CNS_NRT-SurveyResponses_2019-2023-qualitativeResponses.csv provides the set of qualitative survey question responses.
-  *	Quantitative survey questions responses and metadata, grouped
-    *	CNS_NRT-Survey_2019-2023_general.csv & CNS_NRT-Survey_2019-2023_general_meta.csv include quantitative questions (…_meta.csv) and responses asked of all participants.
-    *	CNS_NRT-Survey_2019-2023_students.csv & CNS_NRT-Survey_2019-2023_students_meta.csv include quantitative questions (…_meta.csv) and responses asked of all doctoral fellow students.
-    *	CNS_NRT-Survey_2019-2023_faculty.csv & CNS_NRT-Survey_2019-2023_faculty_meta.csv include quantitative questions (…_meta.csv) and responses asked of faculty.
-    *	CNS_NRT-Survey_2019-2023_continue.csv & CNS_NRT-Survey_2019-2023_continue_meta.csv include quantitative questions (…_meta.csv) and responses, asked of all participants related to program activities that respondents think should be continued after the conclusion of the CNS NRT program.
+* ../surveys/ includes data related to the CNS NRT annual survey.
+  * CNS_NRT-SurveyResponses_2019-2023-prepared.csv provides the annual survey responses from 2019-2023 from Qualtrics. Responses have been prepared to: 
+    * Remove identifying information for respondent, including names, email addresses, geolocation data, and IP addresses. 
+    * Names provided in qualitative responses have been de-identified.
+  * CNS_NRT-SurveyResponseRates_2019-2023.csv provide survey response rates for each annual survey response rates for each CNS NRT member group.
+  * CNS_NRT-SurveyResponses_2019-2023-qualitativeResponses.csv provides the set of qualitative survey question responses.
+  * Quantitative survey questions responses and metadata, grouped
+    * CNS_NRT-Survey_2019-2023_general.csv & CNS_NRT-Survey_2019-2023_general_meta.csv include quantitative questions (…_meta.csv) and responses asked of all participants.
+    * CNS_NRT-Survey_2019-2023_students.csv & CNS_NRT-Survey_2019-2023_students_meta.csv include quantitative questions (…_meta.csv) and responses asked of all doctoral fellow students.
+    * CNS_NRT-Survey_2019-2023_faculty.csv & CNS_NRT-Survey_2019-2023_faculty_meta.csv include quantitative questions (…_meta.csv) and responses asked of faculty.
+    * CNS_NRT-Survey_2019-2023_continue.csv & CNS_NRT-Survey_2019-2023_continue_meta.csv include quantitative questions (…_meta.csv) and responses, asked of all participants related to program activities that respondents think should be continued after the conclusion of the CNS NRT program.
     * CNS_NRT-Survey_2019-2023_qualitative.csv & CNS_NRT-Survey_2019-2023_qualitative_meta.csv include qualitative questions (…_meta.csv) and responses, asked of all participants related to program activities that respondents think should be continued after the conclusion of the CNS NRT program.
 *	../publications/ includes publication records that have been reported to NSF by CNS NRT members.
   *	CNS_NRT-2024.08.14-publications-wos_gs.bib is Bibtex data set of CNS NRT publications collected from Web of Science, Google Scholar, and NSF Reporter. 
@@ -32,7 +32,7 @@ This directory contains three groups of data that are processed by R scripts to 
   *	CNS_NRT-publications-pubid_year_author-list.csv An index of authors and publication identifiers, and author's CNS NRT role used in the scientometric analysis.
   * CNS_NRT-publications-pubid-drop_author.csv An index of group authors and publication identifiers excluded from analysis.
 
-2) /analysis/
+### 2. /analysis/
 
 This directory mirrors the /data/ directory organizational structure of .../membership/, .../surveys/, & .../publications/. The directory is where analysis results (by R scripts) that used in the publication text. 
 * ../membership/ includes:
@@ -53,20 +53,20 @@ This directory mirrors the /data/ directory organizational structure of .../memb
     * CNS_NRT-publications-coauthorship_coordinates.csv & CNS_NRT-publications-coauthorship_coordinates_2018-2021.csv provide coordinate data joined to author node lists.
     * CNS_NRT-publications-coauthorship_nodes.csv & CNS_NRT-publications-coauthorship_nodes_2018-2021.csv provide author node lists and related data for co-authorship networks.
     * CNS_NRT-publications-coauthorship_edges.csv & CNS_NRT-publications-coauthorship_edges_2018-2021.csv provide author node lists and related data for co-authorship networks.
-* ../author_analysis/ includes further analysis of author publication counts and the relationships identified in the network. 
-  * CNS_NRT-publications-author_stats.csv provides author publication statistics used in the networks; variables include: author group, publication count (with annual cumulative counts). 
-  * CNS_NRT-publications-author_relationships_stats.csv provides analysis of the co-authorship network relationship pairs (dyads) identified in the co-authorship network analysis (e.g., doctoral fellow::collaborators, or faculty::doctoral fellows).
-* ../group_analysis/ includes annualized publication count statistics for author and publications author by different NRT author groups (e.g., doctoral fellows, faculty, & collaborators).
-    * CNS_NRT-publications-group_author_count.csv
-    * CNS_NRT-publications-group+year_author_count-long.csv & CNS_NRT-publications-group+year_author_count-wide.csv
-    * CNS_NRT-publications-group+year_pub_count-long.csv & CNS_NRT-publications-group+year_pub_count-wide.csv
+  * ../author_analysis/ includes further analysis of author publication counts and the relationships identified in the network. 
+    * CNS_NRT-publications-author_stats.csv provides author publication statistics used in the networks; variables include: author group, publication count (with annual cumulative counts). 
+    * CNS_NRT-publications-author_relationships_stats.csv provides analysis of the co-authorship network relationship pairs (dyads) identified in the co-authorship network analysis (e.g., doctoral fellow::collaborators, or faculty::doctoral fellows).
+  * ../group_analysis/ includes annualized publication count statistics for author and publications author by different NRT author groups (e.g., doctoral fellows, faculty, & collaborators).
+      * CNS_NRT-publications-group_author_count.csv
+      * CNS_NRT-publications-group+year_author_count-long.csv & CNS_NRT-publications-group+year_author_count-wide.csv
+      * CNS_NRT-publications-group+year_pub_count-long.csv & CNS_NRT-publications-group+year_pub_count-wide.csv
   * ../wos_analysis/ includes publication and citation analysis results, collected on October 23, 2024.
-    * CNS_NRT-publications-wos_2018-2024.csv provides Web of Science records for 64 publications located on WoS databases, identified using the NSF Award ID and title searches.
-    * CNS_NRT-publications-wos_author_affiliations.csv provides data on author affiliations identified by Web of Science
-    * CNS_NRT-publications-wos_categories_journal.csv provides journal Web of Science subject categorization to describe disciplinary scope of CNS NRT research.
-    * CNS_NRT-publications-wos_citation_report_2018-2024.csv provides citation analysis from Web of Science for publications, includes the Sum of the Times Cited, Average Citations per Item, and h-index for 64 publications.
+      * CNS_NRT-publications-wos_2018-2024.csv provides Web of Science records for 64 publications located on WoS databases, identified using the NSF Award ID and title searches.
+      * CNS_NRT-publications-wos_author_affiliations.csv provides data on author affiliations identified by Web of Science
+      * CNS_NRT-publications-wos_categories_journal.csv provides journal Web of Science subject categorization to describe disciplinary scope of CNS NRT research.
+      * CNS_NRT-publications-wos_citation_report_2018-2024.csv provides citation analysis from Web of Science for publications, includes the Sum of the Times Cited, Average Citations per Item, and h-index for 64 publications.
 
-3) /supporting_information/
+### 3. /supporting_information/
 
 This directory includes supplementary information data for the publication. Data includes:
 * S1 Table. Complex networks and systems NSF research traineeship (CNS NRT) program outcomes.
